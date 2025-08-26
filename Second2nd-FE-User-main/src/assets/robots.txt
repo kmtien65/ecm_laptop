@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap location (localhost demo)
+Sitemap: http://localhost:4200/sitemap.xml
+
+# Allow all pages for user interface
+# SEO-friendly for e-commerce

@@ -6,7 +6,10 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "sitemap": "node scripts/generate-sitemap.js",
+    "sitemap-diagram": "node scripts/generate-sitemap-diagram.js",
+    "sitemap-full": "npm run sitemap && npm run sitemap-diagram"
   },
   "private": true,
   "dependencies": {
